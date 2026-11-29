@@ -13,14 +13,14 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **3 days** Nov 25 ~ Nov 27 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **5 days** Nov 25 ~ Nov 29 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
-- 🔀 merged PR in `junkpiano/nox`: [feat(web): the landing page says no server stores your data, and links the source](https://github.com/junkpiano/nox/pull/229) (2026 Nov 27)
-- 🔀 opened PR in `junkpiano/nox`: [feat(web): the landing page opens before the terms; network content stays behind them](https://github.com/junkpiano/nox/pull/231) (2026 Nov 26)
+- 🔀 merged PR in `junkpiano/nox`: [feat(native): attach an image to a post](https://github.com/junkpiano/nox/pull/232) (2026 Nov 29)
+- 🔀 opened PR in `junkpiano/nox`: [chore(native): Expo SDK 58, which runs when built with Xcode 27](https://github.com/junkpiano/nox/pull/233) (2026 Nov 29)
 - 🐛 closed issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 21)
 - 🐛 opened issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 19)
 - 🔀 opened PR in `junkpiano/yusuke.cloud`: [Add photo gallery from content-manager](https://github.com/junkpiano/yusuke.cloud/pull/136) (2026 Nov 15)
@@ -58,10 +58,10 @@ bash and Emacs, kept small: few dependencies, fast to start, easy to rebuild
 Rust        ████░░░░░░░░░░░░░░░░░░░░   17%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   16%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
-JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
 Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
