@@ -13,7 +13,7 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **6 days** Nov 25 ~ Nov 30 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **7 days** Nov 25 ~ Dec 01 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
@@ -63,8 +63,8 @@ Go          █░░░░░░░░░░░░░░░░░░░░░�
 Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
-Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
+Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Others      ████░░░░░░░░░░░░░░░░░░░░   19%
 ```
 
