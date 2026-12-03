@@ -13,7 +13,7 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **7 days** Nov 25 ~ Dec 01 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **8 days** Nov 25 ~ Dec 02 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
@@ -58,10 +58,10 @@ bash and Emacs, kept small: few dependencies, fast to start, easy to rebuild
 Rust        ████░░░░░░░░░░░░░░░░░░░░   17%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   16%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
-C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
+C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
