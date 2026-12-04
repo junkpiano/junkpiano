@@ -13,17 +13,18 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **8 days** Nov 25 ~ Dec 02 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **10 days** Nov 25 ~ Dec 04 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
-- 🔀 merged PR in `junkpiano/nox`: [feat(native): attach an image to a post](https://github.com/junkpiano/nox/pull/232) (2026 Nov 29)
-- 🔀 opened PR in `junkpiano/nox`: [chore(native): Expo SDK 58, which runs when built with Xcode 27](https://github.com/junkpiano/nox/pull/233) (2026 Nov 29)
+- 🔀 merged PR in `junkpiano/yusuke.cloud`: [portfolio: use PaperMod's post layout, no stylesheet of its own](https://github.com/junkpiano/yusuke.cloud/pull/137) (2026 Dec 04)
+- 🔀 opened PR in `junkpiano/yusuke.cloud`: [portfolio: use PaperMod's post layout, no stylesheet of its own](https://github.com/junkpiano/yusuke.cloud/pull/137) (2026 Dec 04)
+- 🔀 merged PR in `junkpiano/nox`: [fix(ios): zaps on profiles only, iPhone only, for App Review](https://github.com/junkpiano/nox/pull/208) (2026 Dec 03)
+- 🔀 opened PR in `junkpiano/nox`: [fix(native): compose button shows at start-up, and on profiles](https://github.com/junkpiano/nox/pull/237) (2026 Dec 03)
 - 🐛 closed issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 21)
 - 🐛 opened issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 19)
-- 🔀 opened PR in `junkpiano/yusuke.cloud`: [Add photo gallery from content-manager](https://github.com/junkpiano/yusuke.cloud/pull/136) (2026 Nov 15)
 - 🔀 closed PR in `junkpiano/nox`: [chore(deps): bump the native group in /native with 3 updates](https://github.com/junkpiano/nox/pull/205) (2026 Nov 08)
 
 ## Top Projects
@@ -59,8 +60,8 @@ Rust        ████░░░░░░░░░░░░░░░░░░�
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   16%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
