@@ -13,14 +13,14 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **10 days** Nov 25 ~ Dec 04 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **11 days** Nov 25 ~ Dec 05 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
+- 🔀 opened PR in `junkpiano/yusuke.cloud`: [portfolio: leave the profile to the home page](https://github.com/junkpiano/yusuke.cloud/pull/138) (2026 Dec 05)
 - 🔀 merged PR in `junkpiano/yusuke.cloud`: [portfolio: use PaperMod's post layout, no stylesheet of its own](https://github.com/junkpiano/yusuke.cloud/pull/137) (2026 Dec 04)
-- 🔀 opened PR in `junkpiano/yusuke.cloud`: [portfolio: use PaperMod's post layout, no stylesheet of its own](https://github.com/junkpiano/yusuke.cloud/pull/137) (2026 Dec 04)
 - 🔀 merged PR in `junkpiano/nox`: [fix(ios): zaps on profiles only, iPhone only, for App Review](https://github.com/junkpiano/nox/pull/208) (2026 Dec 03)
 - 🔀 opened PR in `junkpiano/nox`: [fix(native): compose button shows at start-up, and on profiles](https://github.com/junkpiano/nox/pull/237) (2026 Dec 03)
 - 🐛 closed issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 21)
@@ -59,9 +59,9 @@ bash and Emacs, kept small: few dependencies, fast to start, easy to rebuild
 Rust        ████░░░░░░░░░░░░░░░░░░░░   17%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   16%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
-JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
