@@ -13,25 +13,24 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **11 days** Nov 25 ~ Dec 05 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **12 days** Nov 25 ~ Dec 06 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
+- 🚀 Released `v1.0.0` in `junkpiano/kubar-releases` (2026 Dec 06)
 - 🔀 opened PR in `junkpiano/yusuke.cloud`: [portfolio: leave the profile to the home page](https://github.com/junkpiano/yusuke.cloud/pull/138) (2026 Dec 05)
 - 🔀 merged PR in `junkpiano/yusuke.cloud`: [portfolio: use PaperMod's post layout, no stylesheet of its own](https://github.com/junkpiano/yusuke.cloud/pull/137) (2026 Dec 04)
 - 🔀 merged PR in `junkpiano/nox`: [fix(ios): zaps on profiles only, iPhone only, for App Review](https://github.com/junkpiano/nox/pull/208) (2026 Dec 03)
 - 🔀 opened PR in `junkpiano/nox`: [fix(native): compose button shows at start-up, and on profiles](https://github.com/junkpiano/nox/pull/237) (2026 Dec 03)
-- 🐛 closed issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 21)
-- 🐛 opened issue in `junkpiano/kubar`: [kubectl not found when installed via zerobrew](https://github.com/junkpiano/kubar/issues/1) (2026 Nov 19)
 - 🔀 closed PR in `junkpiano/nox`: [chore(deps): bump the native group in /native with 3 updates](https://github.com/junkpiano/nox/pull/205) (2026 Nov 08)
 
 ## Top Projects
 
 ### [scientist](https://github.com/junkpiano/scientist) `Swift`
 A Swift library for carefully refactoring critical paths.  
-⭐ 13 · 🍴 3
+⭐ 14 · 🍴 3
 
 ### [figma-api-go](https://github.com/junkpiano/figma-api-go) `Go`
 Figma(https://www.figma.com) API Client in Go  
@@ -45,23 +44,23 @@ Jira Client in Go
 Bobobot for Telegram  
 ⭐ 2 · 🍴 0
 
-### [kubar](https://github.com/junkpiano/kubar) `Swift`
-Your Kubernetes cluster in the macOS menu bar  
-⭐ 1 · 🍴 0
-
 ### [dotfiles-v2](https://github.com/junkpiano/dotfiles-v2) `Shell`
 bash and Emacs, kept small: few dependencies, fast to start, easy to rebuild  
+⭐ 1 · 🍴 0
+
+### [gh-readme-gen](https://github.com/junkpiano/gh-readme-gen) `Rust`
+No description  
 ⭐ 1 · 🍴 0
 
 ## Languages
 
 ```
-Rust        ████░░░░░░░░░░░░░░░░░░░░   17%
-Swift       ███░░░░░░░░░░░░░░░░░░░░░   16%
+Rust        ████░░░░░░░░░░░░░░░░░░░░   18%
+Swift       ███░░░░░░░░░░░░░░░░░░░░░   15%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
-Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
