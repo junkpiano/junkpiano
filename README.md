@@ -13,19 +13,18 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **13 days** Nov 25 ~ Dec 07 | **14 days** Aug 05 ~ Aug 18 | **93** |
+| **14 days** Nov 25 ~ Dec 08 | **14 days** Aug 05 ~ Aug 18 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
+- 🔀 merged PR in `junkpiano/nox`: [feat(web): the landing page opens before the terms; network content stays behind them](https://github.com/junkpiano/nox/pull/231) (2026 Dec 08)
+- 🔀 merged PR in `junkpiano/yusuke.cloud`: [portfolio: leave the profile to the home page](https://github.com/junkpiano/yusuke.cloud/pull/138) (2026 Dec 08)
+- 🔀 opened PR in `junkpiano/nox`: [fix(sign-in): label the public-key field plainly](https://github.com/junkpiano/nox/pull/241) (2026 Dec 08)
 - 🐛 opened issue in `openclaw/openclaw`: [[Bug]: process_memory_threshold counts reclaimable page cache under cgroup v2, so warnings fire at ~50% RSS](https://github.com/openclaw/openclaw/issues/214490) (2026 Dec 07)
 - 🚀 Released `v1.0.0` in `junkpiano/kubar-releases` (2026 Dec 06)
 - 🔀 opened PR in `junkpiano/yusuke.cloud`: [portfolio: leave the profile to the home page](https://github.com/junkpiano/yusuke.cloud/pull/138) (2026 Dec 05)
-- 🔀 merged PR in `junkpiano/yusuke.cloud`: [portfolio: use PaperMod's post layout, no stylesheet of its own](https://github.com/junkpiano/yusuke.cloud/pull/137) (2026 Dec 04)
-- 🔀 merged PR in `junkpiano/nox`: [fix(ios): zaps on profiles only, iPhone only, for App Review](https://github.com/junkpiano/nox/pull/208) (2026 Dec 03)
-- 🔀 opened PR in `junkpiano/nox`: [fix(native): compose button shows at start-up, and on profiles](https://github.com/junkpiano/nox/pull/237) (2026 Dec 03)
-- 🔀 closed PR in `junkpiano/nox`: [chore(deps): bump the native group in /native with 3 updates](https://github.com/junkpiano/nox/pull/205) (2026 Nov 08)
 
 ## Top Projects
 
@@ -59,13 +58,13 @@ No description
 Rust        ████░░░░░░░░░░░░░░░░░░░░   18%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   15%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
+C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
-C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
-Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
+Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Others      ████░░░░░░░░░░░░░░░░░░░░   19%
 ```
 
