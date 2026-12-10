@@ -13,18 +13,19 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **15 days** Nov 25 ~ Dec 09 | **15 days** Nov 25 ~ Dec 09 | **93** |
+| **16 days** Nov 25 ~ Dec 10 | **16 days** Nov 25 ~ Dec 10 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
+- 🔀 merged PR in `junkpiano/yusuke.cloud`: [Add photo gallery from content-manager](https://github.com/junkpiano/yusuke.cloud/pull/136) (2026 Dec 10)
+- 🐛 closed issue in `junkpiano/dotfiles-v2`: [Prompt: put the cursor on its own line when the directory is long](https://github.com/junkpiano/dotfiles-v2/issues/1) (2026 Dec 10)
+- 🚀 Released `v1.2.0-beta.3` in `junkpiano/kubar-releases` (2026 Dec 10)
 - 🔀 merged PR in `junkpiano/nox`: [feat(web): a landing page that wins readers](https://github.com/junkpiano/nox/pull/230) (2026 Dec 09)
-- 🚀 Released `v1.1.0` in `junkpiano/kubar-releases` (2026 Dec 09)
 - 🐛 closed issue in `junkpiano/kubar-releases`: [[UI] Pod delete button cannot be clicked when scrollbar overwraps](https://github.com/junkpiano/kubar-releases/issues/1) (2026 Dec 09)
 - 🐛 opened issue in `junkpiano/kubar-releases`: [[UI] Pod delete button cannot be clicked when scrollbar overwraps](https://github.com/junkpiano/kubar-releases/issues/1) (2026 Dec 09)
 - 🐛 opened issue in `junkpiano/dotfiles-v2`: [Prompt: put the cursor on its own line when the directory is long](https://github.com/junkpiano/dotfiles-v2/issues/1) (2026 Dec 09)
-- 🔀 merged PR in `junkpiano/yusuke.cloud`: [portfolio: leave the profile to the home page](https://github.com/junkpiano/yusuke.cloud/pull/138) (2026 Dec 08)
 - 🔀 opened PR in `junkpiano/nox`: [fix(sign-in): label the public-key field plainly](https://github.com/junkpiano/nox/pull/241) (2026 Dec 08)
 - 🐛 opened issue in `openclaw/openclaw`: [[Bug]: process_memory_threshold counts reclaimable page cache under cgroup v2, so warnings fire at ~50% RSS](https://github.com/openclaw/openclaw/issues/214490) (2026 Dec 07)
 - 🔀 opened PR in `junkpiano/yusuke.cloud`: [portfolio: leave the profile to the home page](https://github.com/junkpiano/yusuke.cloud/pull/138) (2026 Dec 05)
@@ -61,13 +62,13 @@ No description
 Rust        ████░░░░░░░░░░░░░░░░░░░░   18%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   15%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
+C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
-JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
-C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
-Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
+Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Others      ████░░░░░░░░░░░░░░░░░░░░   19%
 ```
 
