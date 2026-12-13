@@ -13,14 +13,14 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **0 days**  | **16 days** Nov 25 ~ Dec 10 | **93** |
+| **1 days** Dec 13 | **16 days** Nov 25 ~ Dec 10 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
+- 🔀 opened PR in `junkpiano/nox`: [docs: say what nox is at the top of the README and in the page description](https://github.com/junkpiano/nox/pull/251) (2026 Dec 13)
 - 🔀 merged PR in `junkpiano/nox`: [feat(ipad): run the phone app on iPad in one reading column](https://github.com/junkpiano/nox/pull/250) (2026 Dec 12)
-- 🔀 opened PR in `junkpiano/nox`: [feat(ipad): run the phone app on iPad in one reading column](https://github.com/junkpiano/nox/pull/250) (2026 Dec 12)
 - 🔀 merged PR in `junkpiano/yusuke.cloud`: [Add photo gallery from content-manager](https://github.com/junkpiano/yusuke.cloud/pull/136) (2026 Dec 10)
 - 🐛 closed issue in `junkpiano/dotfiles-v2`: [Prompt: put the cursor on its own line when the directory is long](https://github.com/junkpiano/dotfiles-v2/issues/1) (2026 Dec 10)
 - 🚀 Released `v1.2.0-beta.3` in `junkpiano/kubar-releases` (2026 Dec 10)
@@ -62,13 +62,13 @@ No description
 Rust        ████░░░░░░░░░░░░░░░░░░░░   18%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   15%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    8%
+C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
-C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    5%
-Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
+Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Others      ████░░░░░░░░░░░░░░░░░░░░   19%
 ```
 
