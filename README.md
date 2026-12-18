@@ -19,7 +19,7 @@ Thinking in Rust
 
 ## Recent Activity
 
-- 🚀 Released `v1.2.0-beta.5` in `junkpiano/kubar-releases` (2026 Dec 17)
+- 🚀 Released `v1.2.0-beta.6` in `junkpiano/kubar-releases` (2026 Dec 17)
 - 🔀 merged PR in `junkpiano/nox`: [docs: say what nox is at the top of the README and in the page description](https://github.com/junkpiano/nox/pull/251) (2026 Dec 13)
 - 🔀 opened PR in `junkpiano/nox`: [docs: say what nox is at the top of the README and in the page description](https://github.com/junkpiano/nox/pull/251) (2026 Dec 13)
 - 🔀 merged PR in `junkpiano/yusuke.cloud`: [Add photo gallery from content-manager](https://github.com/junkpiano/yusuke.cloud/pull/136) (2026 Dec 10)
@@ -61,11 +61,11 @@ No description
 ```
 Rust        ████░░░░░░░░░░░░░░░░░░░░   18%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   15%
+Python      █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Shell       █░░░░░░░░░░░░░░░░░░░░░░░    7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Shell       █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Python      █░░░░░░░░░░░░░░░░░░░░░░░    7%
 C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
