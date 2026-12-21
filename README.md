@@ -13,22 +13,22 @@ Thinking in Rust
 
 | 🔥 Current Streak | 🏆 Longest Streak | 📦 Public Repos |
 |-------------------|-------------------|-----------------|
-| **1 days** Dec 19 | **16 days** Nov 25 ~ Dec 10 | **93** |
+| **1 days** Dec 21 | **16 days** Nov 25 ~ Dec 10 | **93** |
 
 > *Based on GitHub contribution calendar — last 180 days*
 
 ## Recent Activity
 
+- 🔀 merged PR in `junkpiano/gh-readme-gen`: [Section markers, languages by commits, one activity line per PR/issue](https://github.com/junkpiano/gh-readme-gen/pull/6) (2026 Dec 21)
+- 🔀 merged PR in `junkpiano/nox`: [fix(native): the timeline keeps the reader's place while a load lands](https://github.com/junkpiano/nox/pull/253) (2026 Dec 20)
+- 🔀 opened PR in `junkpiano/nox`: [fix(native): the timeline keeps the reader's place while a load lands](https://github.com/junkpiano/nox/pull/253) (2026 Dec 20)
 - 🚀 Released `v1.2.0-beta.7` in `junkpiano/kubar-releases` (2026 Dec 19)
 - 🔀 opened PR in `junkpiano/gh-readme-gen`: [Section markers, languages by commits, one activity line per PR/issue](https://github.com/junkpiano/gh-readme-gen/pull/6) (2026 Dec 19)
-- 🔀 merged PR in `junkpiano/nox`: [docs: say what nox is at the top of the README and in the page description](https://github.com/junkpiano/nox/pull/251) (2026 Dec 13)
-- 🔀 opened PR in `junkpiano/nox`: [docs: say what nox is at the top of the README and in the page description](https://github.com/junkpiano/nox/pull/251) (2026 Dec 13)
 - 🔀 merged PR in `junkpiano/yusuke.cloud`: [Add photo gallery from content-manager](https://github.com/junkpiano/yusuke.cloud/pull/136) (2026 Dec 10)
 - 🐛 closed issue in `junkpiano/dotfiles-v2`: [Prompt: put the cursor on its own line when the directory is long](https://github.com/junkpiano/dotfiles-v2/issues/1) (2026 Dec 10)
 - 🐛 closed issue in `junkpiano/kubar-releases`: [[UI] Pod delete button cannot be clicked when scrollbar overwraps](https://github.com/junkpiano/kubar-releases/issues/1) (2026 Dec 09)
 - 🐛 opened issue in `junkpiano/kubar-releases`: [[UI] Pod delete button cannot be clicked when scrollbar overwraps](https://github.com/junkpiano/kubar-releases/issues/1) (2026 Dec 09)
 - 🐛 opened issue in `junkpiano/dotfiles-v2`: [Prompt: put the cursor on its own line when the directory is long](https://github.com/junkpiano/dotfiles-v2/issues/1) (2026 Dec 09)
-- 🐛 opened issue in `openclaw/openclaw`: [[Bug]: process_memory_threshold counts reclaimable page cache under cgroup v2, so warnings fire at ~50% RSS](https://github.com/openclaw/openclaw/issues/214490) (2026 Dec 07)
 
 ## Top Projects
 
@@ -61,14 +61,14 @@ No description
 ```
 Rust        ████░░░░░░░░░░░░░░░░░░░░   18%
 Swift       ███░░░░░░░░░░░░░░░░░░░░░   15%
-Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░    7%
-JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
+Ruby        █░░░░░░░░░░░░░░░░░░░░░░░    7%
 C++         █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Python      █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Go          █░░░░░░░░░░░░░░░░░░░░░░░    7%
-Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░    7%
 Emacs Lisp  █░░░░░░░░░░░░░░░░░░░░░░░    4%
+Kotlin      █░░░░░░░░░░░░░░░░░░░░░░░    4%
 Others      ████░░░░░░░░░░░░░░░░░░░░   19%
 ```
 
